@@ -33,6 +33,12 @@
   border-radius: 6px;
 }
 
+#naoya{
+  border-radius: 80px;
+  height: 150px;
+  width: 150px;
+}
+
 .description {
   margin-top: 10px;
   font-size: 14px;
@@ -42,10 +48,11 @@
 .close-btn {
   margin-top: 15px;
   padding: 8px 16px;
-  background-color: crimson;
+  background-color: rgb(217, 220, 20);
   color: white;
   border: none;
   cursor: pointer;
+  border-radius: 5px;
 }
 
 .close-btn:hover {
